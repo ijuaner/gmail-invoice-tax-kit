@@ -3,7 +3,7 @@
 Zero-dependency **Python 3** and **Node.js** toolkit for freelancers, LLC founders, and bookkeepers preparing quarterly or year-end tax packages from Gmail receipts — **without granting third-party cloud OAuth access (`gmail.readonly`) to your inbox**.
 
 > **Want 1-click Gmail Side Panel scanning + automatic PDF attachment renaming + instant Tax ZIP?**
-> Install [**MailLedger on the Chrome Web Store (Free)**](https://chromewebstore.google.com/detail/lacjcddjjlemhbkdgnjgjekchpmfcmom) · [Website](https://mailledger.newideas.cc/) · [Step-by-Step Tax ZIP Guide](https://mailledger.newideas.cc/guides/export-gmail-receipts-to-zip-for-taxes/)
+> Install [**MailLedger on Chrome Web Store (Free)**](https://chromewebstore.google.com/detail/lacjcddjjlemhbkdgnjgjekchpmfcmom) · [**Microsoft Edge Add-ons (Free)**](https://microsoftedge.microsoft.com/addons/detail/bflgegjnlgpkigdeiknkkhnfjjiidoeh) · [Website](https://mailledger.newideas.cc/) · [Step-by-Step Tax ZIP Guide](https://mailledger.newideas.cc/guides/export-gmail-receipts-to-zip-for-taxes/)
 
 ## What This Open-Source Kit Includes
 
