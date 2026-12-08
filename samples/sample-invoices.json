@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2026-10-04",
+    "vendor": "CloudHost Pro",
+    "invoiceNumber": "INV-2026-1004",
+    "currency": "USD",
+    "total": 64.25,
+    "tax": 0.0,
+    "category": "Software & Subscriptions",
+    "description": "Production VPS & Managed DB - October 2026"
+  },
+  {
+    "date": "2026-10-19",
+    "vendor": "Metro Rideshare",
+    "invoiceNumber": "TRIP-88412",
+    "currency": "USD",
+    "total": 38.5,
+    "tax": 3.1,
+    "category": "Travel & Transit",
+    "description": "Airport transfer for client workshop"
+  },
+  {
+    "date": "2026-11-02",
+    "vendor": "DesignSuite Co",
+    "invoiceNumber": "DS-99201",
+    "currency": "USD",
+    "total": 45.0,
+    "tax": 3.6,
+    "category": "Software & Subscriptions",
+    "description": "Annual design seat renewal (monthly installment)"
+  },
+  {
+    "date": "2026-11-18",
+    "vendor": "Northstar Coworking",
+    "invoiceNumber": "NCW-4410",
+    "currency": "USD",
+    "total": 290.0,
+    "tax": 23.2,
+    "category": "Office & Rent",
+    "description": "Dedicated desk pass - November 2026"
+  }
+]
