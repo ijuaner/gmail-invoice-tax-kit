@@ -3,7 +3,7 @@
 Zero-dependency **Python 3** and **Node.js** toolkit for freelancers, LLC founders, and bookkeepers preparing quarterly or year-end tax packages from Gmail receipts — **without granting third-party cloud OAuth access (`gmail.readonly`) to your inbox**.
 
 > **Want 1-click Gmail Side Panel scanning + automatic PDF attachment renaming + instant Tax ZIP?**
-> Install [**MailLedger on Chrome Web Store (Free)**](https://chromewebstore.google.com/detail/lacjcddjjlemhbkdgnjgjekchpmfcmom) · [**Microsoft Edge Add-ons (Free)**](https://microsoftedge.microsoft.com/addons/detail/bflgegjnlgpkigdeiknkkhnfjjiidoeh) · [Website](https://mailledger.newideas.cc/) · [Step-by-Step Tax ZIP Guide](https://mailledger.newideas.cc/guides/export-gmail-receipts-to-zip-for-taxes/)
+> Install [**MailLedger on Chrome Web Store (Free)**](https://chromewebstore.google.com/detail/lacjcddjjlemhbkdgnjgjekchpmfcmom) · [**Microsoft Edge Add-ons (Free)**](https://microsoftedge.microsoft.com/addons/detail/bflgegjnlgpkigdeiknkkhnfjjiidoeh) · [**Firefox Add-ons (Free)**](https://addons.mozilla.org/en-US/firefox/addon/mailledger-gmail-invoice/) · [Website](https://mailledger.newideas.cc/) ([DE](https://mailledger.newideas.cc/de/) / [FR](https://mailledger.newideas.cc/fr/)) · [2026 Interactive Query Builder](https://mailledger.newideas.cc/guides/gmail-search-query-builder-tax-receipts/)
 
 ## What This Open-Source Kit Includes
 
@@ -41,20 +41,26 @@ node bin/gmail-tax-kit.mjs export-csv --input samples/sample-invoices.json --out
 ## Copy-Paste Gmail Tax Queries
 
 ```text
-# Full 2026 Tax Year — Invoices & Receipts
-(invoice OR receipt OR "tax invoice" OR billing OR "payment confirmation" OR statement) after:2026/01/01 before:2027/01/01
+# Full 2026 Tax Year — Invoices, Receipts & Credit Notes (boundary-safe for Jan 1)
+(invoice OR receipt OR "tax invoice" OR billing OR "payment confirmation" OR "credit note" OR refund) after:2025/12/31 before:2027/01/01 -category:promotions -category:social -in:drafts -in:sent
 
 # Q4 2026 PDF Attachments Only
-(invoice OR receipt OR billing) has:attachment filename:pdf after:2026/10/01 before:2027/01/01
+(invoice OR receipt OR billing) has:attachment filename:pdf after:2026/09/30 before:2027/01/01 -category:promotions
 ```
+
+Or generate custom vendor/date queries directly in your browser with our free [2026 Gmail Tax Receipt Search Query Builder](https://mailledger.newideas.cc/guides/gmail-search-query-builder-tax-receipts/).
 
 ## Why Local-First Instead of Cloud Invoice Scrapers?
 
-Traditional cloud tools (WellyBox, Dext, Expensify email forwarding) require continuous mailbox forwarding or offline OAuth tokens stored on remote servers. Both this open-source CLI kit and the [**MailLedger Chrome Extension**](https://chromewebstore.google.com/detail/lacjcddjjlemhbkdgnjgjekchpmfcmom) keep 100% of invoice parsing, PDF bundling, and CSV generation inside your own machine.
+Traditional cloud tools (WellyBox, Dext, Expensify email forwarding) require continuous mailbox forwarding or offline OAuth tokens stored on remote servers. Both this open-source CLI kit and the [**MailLedger Browser Extension**](https://mailledger.newideas.cc/) (Chrome, Microsoft Edge, and Firefox) keep 100% of invoice parsing, PDF bundling, and CSV generation inside your own machine.
 
 ## Related Links
 
-- Chrome Web Store (Live): https://chromewebstore.google.com/detail/lacjcddjjlemhbkdgnjgjekchpmfcmom
-- MailLedger Home: https://mailledger.newideas.cc/
+- Chrome Web Store (Live v0.1.2): https://chromewebstore.google.com/detail/lacjcddjjlemhbkdgnjgjekchpmfcmom
+- Microsoft Edge Add-ons (Live v0.1.2): https://microsoftedge.microsoft.com/addons/detail/bflgegjnlgpkigdeiknkkhnfjjiidoeh
+- Firefox Add-ons / AMO (Live v0.1.2): https://addons.mozilla.org/en-US/firefox/addon/mailledger-gmail-invoice/
+- MailLedger Home: https://mailledger.newideas.cc/ ([Deutsch](https://mailledger.newideas.cc/de/) · [Français](https://mailledger.newideas.cc/fr/))
+- Free Tool — 2026 Gmail Tax Receipt Search Query Builder: https://mailledger.newideas.cc/guides/gmail-search-query-builder-tax-receipts/
 - Guide — Export Gmail Receipts to ZIP for Taxes: https://mailledger.newideas.cc/guides/export-gmail-receipts-to-zip-for-taxes/
+- Comparison — Local Alternative to WellyBox, Dext & Expensify: https://mailledger.newideas.cc/guides/wellybox-dext-alternative-local-gmail-invoices/
 - Zero-Cloud Privacy Architecture: https://mailledger.newideas.cc/privacy/
